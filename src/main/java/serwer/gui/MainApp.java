@@ -230,15 +230,18 @@ public class MainApp extends Application {
         slaTable.getColumns().add(MainApp.<SlaSummary>column("Bilans dostawcy", s -> money(s.providerBalance())));
         slaTable.setColumnResizePolicy(TableView.CONSTRAINED_RESIZE_POLICY);
 
+
         Label note = new Label("Każdy poziom liczony osobno z własnym czasem reakcji serwisu "
                 + "(pole \"Czas reakcji\" z formularza dotyczy tylko zakładki Wyniki). "
                 + "Koszty premium i ultra premium uzupełnij w SlaLevel (Rys. 7.4).");
         note.setWrapText(true);
 
-        VBox box = new VBox(10, slaTable, note);
+
+        VBox box = new VBox(10, slaTable);
         box.setPadding(new Insets(10));
         VBox.setVgrow(slaTable, Priority.ALWAYS);
         return box;
+
     }
 
     private static String percent(double p) {

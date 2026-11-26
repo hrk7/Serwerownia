@@ -21,9 +21,9 @@ public record SlaLevel(String name,
     public static final SlaLevel STANDARD =
             new SlaLevel("standard", 0.95, 52, 200, 50, 24, 430_000, 535_000, 100_000);
     public static final SlaLevel PREMIUM =
-            new SlaLevel("premium", 0.99, 22, 70, 24, 8, 0, 0, 0);
+            new SlaLevel("premium", 0.99, 22, 70, 24, 8, 915_000, 1_050_000, 437_500);
     public static final SlaLevel ULTRA_PREMIUM =
-            new SlaLevel("ultra premium", 0.999, 3, 32, 24, 2, 0, 0, 0);
+            new SlaLevel("ultra premium", 0.999, 3, 32, 24, 2, 2_300_000, 2_500_000, 1_250_000);
 
     public static List<SlaLevel> all() {
         return List.of(STANDARD, PREMIUM, ULTRA_PREMIUM);
